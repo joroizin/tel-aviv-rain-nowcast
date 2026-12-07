@@ -1,0 +1,8 @@
+{
+  // Cloudflare Pages (Free plan): the static app from ./dist plus a small IMS proxy in ./functions.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The Pages project name; the site is published at <name>.pages.dev
+  "name": "tel-aviv-rain-nowcast",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01"
+}

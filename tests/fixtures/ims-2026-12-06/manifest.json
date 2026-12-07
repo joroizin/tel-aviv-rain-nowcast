@@ -1,0 +1,66 @@
+{
+ "data": {
+  "types": {
+   "IMSRadar": [
+    {
+     "id": "1047480",
+     "forecast_time": "2026-12-06 16:20:00",
+     "modified": "2026-12-06 14:30:00",
+     "created": "2026-12-06 14:30:00",
+     "file_name": "/sites/default/files/ims_data/map_images/IMSRadar4GIS/IMSRadar4GIS_202612061620_0.png",
+     "type": "IMSRadar4GIS"
+    },
+    {
+     "id": "1047481",
+     "forecast_time": "2026-12-06 16:25:00",
+     "modified": "2026-12-06 14:32:00",
+     "created": "2026-12-06 14:32:00",
+     "file_name": "/sites/default/files/ims_data/map_images/IMSRadar4GIS/IMSRadar4GIS_202612061625_0.png",
+     "type": "IMSRadar4GIS"
+    },
+    {
+     "id": "1047483",
+     "forecast_time": "2026-12-06 16:30:00",
+     "modified": "2026-12-06 14:35:00",
+     "created": "2026-12-06 14:35:00",
+     "file_name": "/sites/default/files/ims_data/map_images/IMSRadar4GIS/IMSRadar4GIS_202612061630_0.png",
+     "type": "IMSRadar4GIS"
+    },
+    {
+     "id": "1047484",
+     "forecast_time": "2026-12-06 16:35:00",
+     "modified": "2026-12-06 14:41:00",
+     "created": "2026-12-06 14:41:00",
+     "file_name": "/sites/default/files/ims_data/map_images/IMSRadar4GIS/IMSRadar4GIS_202612061635_0.png",
+     "type": "IMSRadar4GIS"
+    },
+    {
+     "id": "1047486",
+     "forecast_time": "2026-12-06 16:40:00",
+     "modified": "2026-12-06 14:45:00",
+     "created": "2026-12-06 14:45:00",
+     "file_name": "/sites/default/files/ims_data/map_images/IMSRadar4GIS/IMSRadar4GIS_202612061640_0.png",
+     "type": "IMSRadar4GIS"
+    },
+    {
+     "id": "1047487",
+     "forecast_time": "2026-12-06 16:45:00",
+     "modified": "2026-12-06 14:50:00",
+     "created": "2026-12-06 14:50:00",
+     "file_name": "/sites/default/files/ims_data/map_images/IMSRadar4GIS/IMSRadar4GIS_202612061645_0.png",
+     "type": "IMSRadar4GIS"
+    },
+    {
+     "id": "1047489",
+     "forecast_time": "2026-12-06 16:50:00",
+     "modified": "2026-12-06 15:00:00",
+     "created": "2026-12-06 15:00:00",
+     "file_name": "/sites/default/files/ims_data/map_images/IMSRadar4GIS/IMSRadar4GIS_202612061650_0.png",
+     "type": "IMSRadar4GIS"
+    }
+   ],
+   "radar": []
+  },
+  "rain_radar_is_active": "1"
+ }
+}
